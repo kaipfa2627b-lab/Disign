@@ -1,11 +1,3 @@
-<div align="center">
+# Shankzz
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-
-  <h1>Built with AI Studio</h2>
-
-  <p>The fastest path from prompt to production with Gemini.</p>
-
-  <a href="https://aistudio.google.com/apps">Start building</a>
-
-</div>
+Native Android-App (Kotlin + Jetpack Compose) im Neon-Smoke-Design mit Crew-Charakteren, 12 eigenen Design-Icons, Live-Design-Studio und synchronisiertem Crew-Aufgaben-Board über Firebase Firestore und Google Sign-In.

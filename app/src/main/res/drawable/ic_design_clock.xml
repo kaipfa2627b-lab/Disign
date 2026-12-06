@@ -1,0 +1,37 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+    <!-- Pink smartwatch strap matching Tickz mouse -->
+    <path
+        android:fillColor="#FF2E93"
+        android:pathData="M17,5h14l1,8H16zM16,35h16l-1,8H17z"
+        android:strokeWidth="2"
+        android:strokeColor="#0D0D14" />
+    <!-- Watch bezel -->
+    <path
+        android:fillColor="#1B1F30"
+        android:pathData="M14,11h20c2.2,0 4,1.8 4,4v18c0,2.2 -1.8,4 -4,4H14c-2.2,0 -4,-1.8 -4,-4V15C10,12.8 11.8,11 14,11z"
+        android:strokeWidth="2.2"
+        android:strokeColor="#0D0D14" />
+    <!-- Side crown -->
+    <path
+        android:fillColor="#FFB82E"
+        android:pathData="M38,20h3v8h-3z"
+        android:strokeWidth="1.5"
+        android:strokeColor="#0D0D14" />
+    <!-- Neon ring dial -->
+    <path
+        android:fillColor="#0E111B"
+        android:pathData="M24,24m-7.5,0a7.5,7.5 0,1 1,15 0a7.5,7.5 0,1 1,-15 0"
+        android:strokeWidth="2"
+        android:strokeColor="#2EE58A" />
+    <!-- Hands -->
+    <path
+        android:pathData="M24,19v5l3.5,2.5"
+        android:strokeWidth="2.2"
+        android:strokeColor="#00E5FF"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+</vector>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Shankzz</string>
+    <string name="hero_subtitle">Neon Smoke Design &amp; 3D Companion Trailer</string>
+    <string name="nav_trailer">Trailer</string>
+    <string name="nav_crew">Crew</string>
+    <string name="nav_icons">Icons</string>
+    <string name="nav_studio">Studio</string>
+    <string name="section_characters">Die 6 Charaktere im Detail</string>
+    <string name="section_icons">Custom Design Icons</string>
+    <string name="search_icons_hint">Icons durchsuchen…</string>
+    <string name="studio_title">Design &amp; Overlay Studio</string>
+    <string name="studio_subtitle">Hintergrund, 2. Ebene &amp; Icon-Dock live testen</string>
+    <string name="exit_app_desc">App beenden</string>
+    <string name="exit_dialog_title">App beenden?</string>
+    <string name="exit_dialog_body">Möchtest du den Shankzz Design Trailer jetzt schließen?</string>
+    <string name="companion_exit_line">Hier beendest du die App, wenn du auf das X drückst.</string>
+    <string name="companion_demo_button">3D Guide starten</string>
+    <string name="system_overlay_channel_name">Shankzz Companion Overlay</string>
+</resources>

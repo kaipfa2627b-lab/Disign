@@ -1,0 +1,7 @@
+.gradle/
+build/
+app/build/
+.build-outputs/
+.kotlin/
+*-debug.log
+local.properties

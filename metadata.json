@@ -1,0 +1,8 @@
+{
+  "name": "Shankzz",
+  "description": "Shankzz Neon Smoke Design Studio mit Crew-Charakteren, Custom Icons und synchronisiertem Crew-Aufgaben-Board.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

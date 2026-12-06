@@ -1,0 +1,34 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+    <!-- Camera body -->
+    <path
+        android:fillColor="#20253A"
+        android:pathData="M10,14h5l3,-4h12l3,4h5c2.2,0 4,1.8 4,4v18c0,2.2 -1.8,4 -4,4H10c-2.2,0 -4,-1.8 -4,-4V18C6,15.8 7.8,14 10,14z"
+        android:strokeWidth="2.2"
+        android:strokeColor="#0D0D14" />
+    <!-- Top flash dot -->
+    <path
+        android:fillColor="#2EE58A"
+        android:pathData="M35.5,18.5m-2,0a2,2 0,1 1,4 0a2,2 0,1 1,-4 0" />
+    <!-- Outer neon lens ring -->
+    <path
+        android:fillColor="#0D0E17"
+        android:pathData="M24,27m-9.5,0a9.5,9.5 0,1 1,19 0a9.5,9.5 0,1 1,-19 0"
+        android:strokeWidth="2.5"
+        android:strokeColor="#00D4FF" />
+    <!-- Inner purple ring -->
+    <path
+        android:fillColor="#7A3BFF"
+        android:pathData="M24,27m-5.5,0a5.5,5.5 0,1 1,11 0a5.5,5.5 0,1 1,-11 0" />
+    <!-- Lens core -->
+    <path
+        android:fillColor="#0B0C14"
+        android:pathData="M24,27m-2.5,0a2.5,2.5 0,1 1,5 0a2.5,2.5 0,1 1,-5 0" />
+    <!-- Gloss reflection -->
+    <path
+        android:fillColor="#CCFFFFFF"
+        android:pathData="M21.5,24.5m-1.4,0a1.4,1.4 0,1 1,2.8 0a1.4,1.4 0,1 1,-2.8 0" />
+</vector>

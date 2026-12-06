@@ -1,0 +1,29 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+    <!-- Back tilted card -->
+    <path
+        android:fillColor="#7A3BFF"
+        android:pathData="M12,6h26c2.2,0 4,1.8 4,4v22c0,2.2 -1.8,4 -4,4H12c-2.2,0 -4,-1.8 -4,-4V10C8,7.8 9.8,6 12,6z"
+        android:strokeWidth="2"
+        android:strokeColor="#0D0D14" />
+    <!-- Front gallery frame -->
+    <path
+        android:fillColor="#1A1E30"
+        android:pathData="M8,12h26c2.2,0 4,1.8 4,4v22c0,2.2 -1.8,4 -4,4H8c-2.2,0 -4,-1.8 -4,-4V16C4,13.8 5.8,12 8,12z"
+        android:strokeWidth="2.2"
+        android:strokeColor="#0D0D14" />
+    <!-- Neon hills -->
+    <path
+        android:fillColor="#2EE58A"
+        android:pathData="M6,38l8,-10l6,6l6,-8l10,12z" />
+    <path
+        android:fillColor="#00D4FF"
+        android:pathData="M18,38l8,-12l10,12z" />
+    <!-- Sun orb -->
+    <path
+        android:fillColor="#FF2E93"
+        android:pathData="M14,21m-3.2,0a3.2,3.2 0,1 1,6.4 0a3.2,3.2 0,1 1,-6.4 0" />
+</vector>

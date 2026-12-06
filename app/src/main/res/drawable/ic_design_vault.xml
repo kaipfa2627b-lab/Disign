@@ -1,0 +1,28 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+    <!-- Vault/Wallet frame -->
+    <path
+        android:fillColor="#1E2336"
+        android:pathData="M8,12h32c2.2,0 4,1.8 4,4v20c0,2.2 -1.8,4 -4,4H8c-2.2,0 -4,-1.8 -4,-4V16C4,13.8 5.8,12 8,12z"
+        android:strokeWidth="2.2"
+        android:strokeColor="#0D0D14" />
+    <!-- Gold neon accent flap -->
+    <path
+        android:fillColor="#FFB82E"
+        android:pathData="M27,20h17v12H27c-3.3,0 -6,-2.7 -6,-6S23.7,20 27,20z"
+        android:strokeWidth="2"
+        android:strokeColor="#0D0D14" />
+    <!-- Clasp gem -->
+    <path
+        android:fillColor="#FF2E93"
+        android:pathData="M28,26m-2.5,0a2.5,2.5 0,1 1,5 0a2.5,2.5 0,1 1,-5 0" />
+    <!-- Top stitch shine -->
+    <path
+        android:pathData="M10,16h24"
+        android:strokeWidth="1.8"
+        android:strokeColor="#00D4FF"
+        android:strokeLineCap="round" />
+</vector>

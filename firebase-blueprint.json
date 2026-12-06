@@ -1,0 +1,50 @@
+{
+  "entities": {
+    "Task": {
+      "title": "Crew Task",
+      "description": "Synchronized crew task assigned to a Shankzz character and custom design icon.",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string", "description": "Owner Firebase Auth UID." },
+        "title": { "type": "string", "description": "Task title (1..120 chars)." },
+        "notes": { "type": "string", "description": "Optional task notes (0..500 chars)." },
+        "priority": { "type": "string", "enum": ["LOW", "MEDIUM", "HIGH"] },
+        "completed": { "type": "boolean", "description": "Completion state." },
+        "assignedCharacterId": { "type": "string", "description": "Assigned crew character ID." },
+        "iconId": { "type": "string", "description": "Assigned custom design icon ID." },
+        "createdAt": { "type": "string", "format": "date-time", "description": "Server timestamp on creation." },
+        "updatedAt": { "type": "string", "format": "date-time", "description": "Server timestamp on update." }
+      },
+      "required": ["userId", "title", "notes", "priority", "completed", "assignedCharacterId", "iconId", "createdAt", "updatedAt"]
+    },
+    "StudioPreferences": {
+      "title": "Studio Preferences",
+      "description": "Persisted Neon-Smoke Studio styling, favorites, and custom icon dock configuration.",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string", "description": "Owner Firebase Auth UID." },
+        "featuredCharacterId": { "type": "string", "description": "Featured hero character ID." },
+        "activeAuraTone": { "type": "string", "enum": ["SPECTRUM", "MAGENTA", "AMBER", "EMERALD", "CYAN", "VIOLET"] },
+        "smokeIntensity": { "type": "number", "description": "Background smoke intensity (0.25..1.0)." },
+        "neonGlowEnabled": { "type": "boolean", "description": "Enable neon glow highlights." },
+        "iconFrameStyle": { "type": "string", "enum": ["NEON_GLASS", "CHROME_BADGE", "MINIMAL_GLOW"] },
+        "favoriteCharacterIds": { "type": "array", "description": "Favorited character IDs (max 10)." },
+        "favoriteIconIds": { "type": "array", "description": "Favorited icon IDs (max 20)." },
+        "dockIconIds": { "type": "array", "description": "Pinned dock icon IDs (1..4)." },
+        "createdAt": { "type": "string", "format": "date-time", "description": "Server timestamp on creation." },
+        "updatedAt": { "type": "string", "format": "date-time", "description": "Server timestamp on update." }
+      },
+      "required": ["userId", "featuredCharacterId", "activeAuraTone", "smokeIntensity", "neonGlowEnabled", "iconFrameStyle", "favoriteCharacterIds", "favoriteIconIds", "dockIconIds", "createdAt", "updatedAt"]
+    }
+  },
+  "firestore": {
+    "/users/{userId}/tasks/{taskId}": {
+      "schema": { "$ref": "#/entities/Task" },
+      "description": "Per-user Crew Aufgaben tasks subcollection."
+    },
+    "/users/{userId}/preferences/{prefId}": {
+      "schema": { "$ref": "#/entities/StudioPreferences" },
+      "description": "Per-user Studio design preferences singleton document (prefId = 'studio')."
+    }
+  }
+}

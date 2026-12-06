@@ -1,0 +1,29 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+    <!-- Controller body -->
+    <path
+        android:fillColor="#1F2438"
+        android:pathData="M13,14h22c4.4,0 8,3.6 8,8l1,10c0.3,3.3 -2.3,6 -5.5,6c-2,0 -3.9,-1.1 -4.9,-2.8L31,31H17l-2.6,4.2c-1,1.7 -2.9,2.8 -4.9,2.8C6.3,38 3.7,35.3 4,32l1,-10C5,17.6 8.6,14 13,14z"
+        android:strokeWidth="2.2"
+        android:strokeColor="#0D0D14" />
+    <!-- Neon D-pad -->
+    <path
+        android:fillColor="#00D4FF"
+        android:pathData="M14,19h4v3h3v4h-3v3h-4v-3h-3v-4h3z" />
+    <!-- Action buttons -->
+    <path
+        android:fillColor="#FF2E93"
+        android:pathData="M34,20m-2.2,0a2.2,2.2 0,1 1,4.4 0a2.2,2.2 0,1 1,-4.4 0" />
+    <path
+        android:fillColor="#2EE58A"
+        android:pathData="M30,24m-2.2,0a2.2,2.2 0,1 1,4.4 0a2.2,2.2 0,1 1,-4.4 0" />
+    <path
+        android:fillColor="#FFB82E"
+        android:pathData="M34,28m-2.2,0a2.2,2.2 0,1 1,4.4 0a2.2,2.2 0,1 1,-4.4 0" />
+    <path
+        android:fillColor="#7A3BFF"
+        android:pathData="M38,24m-2.2,0a2.2,2.2 0,1 1,4.4 0a2.2,2.2 0,1 1,-4.4 0" />
+</vector>

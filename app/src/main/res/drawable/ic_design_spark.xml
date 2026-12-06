@@ -1,0 +1,22 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+    <!-- Dark hexagonal shield -->
+    <path
+        android:fillColor="#181C2E"
+        android:pathData="M24,4L40,12v14c0,10 -6.8,17.5 -16,20C14.8,43.5 8,36 8,26V12L24,4z"
+        android:strokeWidth="2.2"
+        android:strokeColor="#2EE58A" />
+    <!-- Electric bolt -->
+    <path
+        android:fillColor="#FFB82E"
+        android:pathData="M26,10L14,26h8l-2,12l14,-16h-8z"
+        android:strokeWidth="1.8"
+        android:strokeColor="#0D0D14" />
+    <!-- Specular core -->
+    <path
+        android:fillColor="#00E5FF"
+        android:pathData="M24.5,14.5L17.5,24.5h5.5l-1,7.5l8.5,-9.5h-5.5z" />
+</vector>
